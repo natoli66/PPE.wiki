@@ -1,0 +1,19 @@
+Journal de bord - EQUIPE 2
+
+
+Semaine 1 : (26/09 - 1/10)
+Analyse du projet et des connaissances demandés (sylex/twig/doctrine..)
+
+Semaine 2 : (2/10 - 8/10)
+Création de la base de données
+Répartition des taches
+Création d’un dossier partagé sur le drive
+Début de la création des classes
+
+Semaine 3 : (9/10 - 15/10)
+Implémentation de twig dans le projet
+Création de la page d’authentification et d’inscription
+Création des nouvelles classes liées à twig
+
+Semaine 4/5 : (16/10 - 29/10)
+Correction des erreurs et optimisation du code
